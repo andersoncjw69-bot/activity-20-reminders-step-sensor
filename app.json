@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Activity 20 — Reminders and Step Sensor",
+    "slug": "m2-activity-20-reminders-step-sensor",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.telebort.m2activity20remindersstepsensor",
+      "permissions": [
+        "android.permission.health.READ_STEPS",
+        "android.permission.ACTIVITY_RECOGNITION",
+        "android.permission.POST_NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      "expo-notifications",
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "This app uses motion data to count your live steps while you train. It stays on your phone."
+        }
+      ],
+      "react-native-health-connect",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 26
+          }
+        }
+      ]
+    ]
+  }
+}
